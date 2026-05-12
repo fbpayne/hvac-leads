@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prohvacsocal.com/sitemap.xml
