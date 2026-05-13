@@ -7,8 +7,8 @@ app = Flask(__name__)
 CORS(app)
 
 # Airtable Configuration
-AIRTABLE_API_KEY = "YOUR_KEY_HERE"
-AIRTABLE_BASE_ID = "YOUR_BASE_ID_HERE"
+AIRTABLE_API_KEY = " patyJebznVSSmbMBQ"
+AIRTABLE_BASE_ID = "appEUKQrHi57qaaKN"
 AIRTABLE_TABLE_NAME = "Payne Ventures Leads"
 
 def get_table_id():
